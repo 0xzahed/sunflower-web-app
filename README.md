@@ -131,7 +131,7 @@ For issues or questions, please check:
 
 ## 📝 License
 
-This project is for educational and research purposes.
+The code is released under the [MIT License](LICENSE). The license does not cover the dataset or the trained model files, which are for education and research.
 
 ---
 
